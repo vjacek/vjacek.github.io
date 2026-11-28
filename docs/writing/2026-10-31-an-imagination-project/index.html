@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html
+  lang="en-us"
+  dir="ltr"
+>
+  <head>
+    <link href="https://gmpg.org/xfn/11" rel="profile" />
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<meta name="generator" content="Hugo 0.152.2">
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>An Imagination Project &middot; Victor Jacek</title>
+<meta
+  name="description"
+  content=""
+/>
+
+
+<link
+  rel="stylesheet"
+  href="https://fonts.googleapis.com/css?family=Abril+Fatface|PT+Sans:400,400i,700"
+/>
+
+
+<link
+  type="text/css"
+  rel="stylesheet"
+  href="https://vjacek.github.io/css/print.css"
+  media="print"
+/>
+<link
+  type="text/css"
+  rel="stylesheet"
+  href="https://vjacek.github.io/css/poole.css"
+/>
+<link
+  type="text/css"
+  rel="stylesheet"
+  href="https://vjacek.github.io/css/syntax.css"
+/>
+<link type="text/css" rel="stylesheet" href="https://vjacek.github.io/css/hyde.css" />
+
+
+<link rel="apple-touch-icon-precomposed" sizes="144x144" href="../../vj.png" />
+<link rel="shortcut icon" href="../../vj.png" />
+
+
+
+  </head>
+  <body
+    class=" "
+  >
+    <aside class="sidebar">
+  <div class="container sidebar-sticky">
+    <div class="sidebar-title">
+      <a href="https://vjacek.github.io/">Victor Jacek</a>
+    </div>
+
+    <nav>
+      <ul class="sidebar-nav">
+        <li>
+          <a href="../../book-reviews/"
+            >Book Reviews</a
+          >
+        </li>
+        <li>
+          <a href="../../writing/"
+            >Writing</a
+          >
+        </li>
+        
+
+        <hr />
+
+        <li><a href="https://victorjacekphotography.com/" target="_blank"> Photography Portfolio </a></li><li><a href="http://1headline.com" target="_blank"> 1headline </a></li>
+
+        <hr />
+
+        <li><a href="https://github.com/vjacek/" target="_blank"> GitHub </a></li><li><a href="https://www.linkedin.com/in/victorjacek/" target="_blank"> LinkedIn </a></li><li><a href="https://www.instagram.com/victorjacekphotography/" target="_blank"> Instagram </a></li>
+      </ul>
+    </nav>
+  </div>
+</aside>
+
+
+    <main class="content container"><div class="post">
+  <h1>An Imagination Project</h1>
+  <div class="date">
+    <time datetime=2026-10-31T00:00:00Z class="post-date">October 31, 2026</time>
+  </div>
+  <p>Imagination is the most powerful special effect humans will ever have.</p>
+<p>Really great media knows this: <em>Jaws</em> forgoes showing the shark itself for nearly the entire film while viewers get increasingly anxious. <em>Close Encounters of the Third Kind</em> is a fantastic cerebral horror story where the aliens appear for a short sequence at the end. And in <em>Jurassic Park</em> the dinosaurs are of course scary, but what&rsquo;s really terrifying is not knowing just how close they might be to finding your hiding spot.</p>
+<p>Walt Disney knew this too, his best rides leveraged imagination in practical effects which are more impressive than what a digital &ldquo;just use a screen&rdquo; solution would result in.</p>
+<p>This isn&rsquo;t exclusive to Spielberg and Disney either, the entire medium of books cause readers to invent our own fear, humor, joy, and awe out of words on a page.</p>
+<p>And long before books, folklore told of monsters, heroes, and great adventures of the ages. These all hinge on the listener&rsquo;s ability to see the stories in their mind&rsquo;s eye, their imagination.</p>
+<p>I wanted to use our unique ability to imagine the unknown as greater than it is, to create a Halloween decoration this year. As inspiration, I pulled from some of my earliest memories of computer games. These have stuck with me in such vivid detail exactly because the lens of childhood imagination I saw them through in the early 90&rsquo;s made them far larger than life.</p>
+<img src="monster-bash.png" alt="Monster Bash" style="max-width: 500px; width: 100%; height: auto;" />
+<img src="cosmo.png" alt="Cosmo's Cosmic Adventure" style="max-width: 500px; width: 100%; height: auto;" />
+<p>And one more piece of inspiration, created longer ago but more recently experienced, comes from Disney&rsquo;s Haunted Mansion:</p>
+<img src="haunted-mansion.png" alt="Haunted Mansion" style="max-width: 500px; width: 100%; height: auto;" />
+<p>The image of blinking eyes hiding in the forest belonging to some unknown terror was incredibly scary at 8 years old, and I think remains just as impactful 30 years later. It relies on your imagination to construct the real fear.</p>
+<p>So I built this.</p>
+<iframe width="560" height="315" src="https://youtube.com/shorts/uUomgHl-334?feature=share" frameborder="0" allowfullscreen></iframe>
+<p><a href="https://youtube.com/shorts/uUomgHl-334?feature=share">Watch on Youtube</a></p>
+<p>Maybe it&rsquo;s demons living in my bushes, or maybe my pack of pet wolves who have been transformed on Halloween Night. Or maybe it&rsquo;s a couple Arduino microcontrollers!</p>
+<img src="arduino.jpg" alt="Finished assembly" style="max-width: 500px; width: 100%; height: auto;" />
+<p>I&rsquo;ve leveraged the imagination of everyone who sees my little display to conjure something much larger than life, and in person the effect is incredible.</p>
+<p>Imagination also enabled another key element of the project: the ability to not care too much about fit and finish aesthetics. Since the entire idea is built upon darkness hiding everything except the blinking LED &ldquo;eyes&rdquo;, I could choose to care about speed, ease, and price, instead of perfection, since perfection would never matter anyways.</p>
+<p>Here&rsquo;s my circuit diagram:</p>
+<img src="circuit.jpg" alt="Circuit diagram" style="max-width: 500px; width: 100%; height: auto;" />
+<p>And the terribly impressive code running on it:</p>
+<pre tabindex="0"><code>void setup() {
+  pinMode(LED_BUILTIN, OUTPUT);
+  pinMode(12, OUTPUT);
+  pinMode(10, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(12, HIGH);
+  digitalWrite(10, HIGH);
+
+  int eyes_open_for = random(5000, 10000);
+  delay(eyes_open_for);
+
+  digitalWrite(12, LOW);
+  digitalWrite(10, LOW);
+  int eyes_closed_for = random(1000, 3000);
+  delay(eyes_closed_for);
+}
+</code></pre><p>I thought about taking a few hours to learn Fusion, Eagle, KiCad, or LaTeX+CircuiTikZ, but this project didn&rsquo;t call for any of that. It took me a whole 120 seconds to use symbols I already knew on the nearest pressed cellulose from <a href="https://www.thepapermouse.com/">The Paper Mouse</a>.</p>
+<p>When building for the real world, separating getting the thing done from the indeed awesome, but project-killing idea of contributing to an open source package that can render circuit diagrams from markdown, is a real skill and strength.</p>
+<p>The backbone is a paint stirrer spraypainted brown. The arduino and battery are hot-glued to it. The wiring is a huge mess, because <em>it doesn&rsquo;t matter</em>! Your <em>imagination</em> is doing all the work here.</p>
+
+</div></main>
+
+     
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y9QXKKR9SE"></script>
+      <script>
+        var doNotTrack = false;
+        if ( false ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-Y9QXKKR9SE');
+        }
+      </script> 
+  </body>
+</html>
