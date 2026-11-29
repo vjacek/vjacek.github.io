@@ -2,6 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://vjacek.github.io/book-reviews/</loc>
+    <lastmod>2026-11-27T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://vjacek.github.io/book-reviews/2026-11-27-working/</loc>
+    <lastmod>2026-11-27T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://vjacek.github.io/writing/2026-10-31-an-imagination-project/</loc>
     <lastmod>2026-10-31T00:00:00+00:00</lastmod>
   </url><url>
@@ -9,9 +15,6 @@
     <lastmod>2026-10-31T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://vjacek.github.io/tags/book-review/</loc>
-    <lastmod>2026-10-16T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://vjacek.github.io/book-reviews/</loc>
     <lastmod>2026-10-16T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://vjacek.github.io/tags/</loc>
